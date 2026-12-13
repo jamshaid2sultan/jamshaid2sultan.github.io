@@ -1,21 +1,393 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Muhammad Jamshaid Sultan Durrani</title>
-    <style>
-        body { font-family: Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 20px; line-height: 1.6; color: #333; }
-        h1 { margin-bottom: 5px; }
-        h2 { color: #555; font-weight: normal; font-size: 1.2em; margin-top: 0; }
-        .links a { margin-right: 15px; text-decoration: none; color: #0366d6; font-weight: bold; }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jamshaid Sultan | Financial Crime and Regulatory Compliance</title>
+<meta name="description" content="Muhammad Jamshaid Sultan Durrani is a CAMS-certified, CBUAE-approved compliance officer combining AML/CFT/CPF and sanctions expertise with SQL, Python and Power BI.">
+<meta name="theme-color" content="#0F2036">
+<meta property="og:title" content="Jamshaid Sultan | Financial Crime and Regulatory Compliance">
+<meta property="og:description" content="AML/CFT/CPF, sanctions and regulatory remediation, backed by data analytics. CAMS certified, CBUAE approved.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230F2036'/%3E%3Ctext x='16' y='22' font-size='15' text-anchor='middle' fill='%23D49A6A' font-family='Georgia'%3EJS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Muhammad Jamshaid Sultan Durrani",
+  "jobTitle": "Compliance Officer",
+  "email": "mailto:jamshaid2sultan@gmail.com",
+  "sameAs": ["https://www.linkedin.com/in/muhammad-jamshaid-sultan"]
+}
+</script>
+<style>
+:root{
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --sans:"Manrope",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --bg:#F4F6F8; --ink:#0F2036; --muted:#4F5C6E; --line:#D3DAE3; --copper:#92522A;
+  --hero-bg:#0F2036; --hero-ink:#EEF2F7; --hero-muted:#B4C0D0; --hero-copper:#D49A6A;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#0B1624; --ink:#E8EDF3; --muted:#9AA7B8; --line:#233349; --copper:#D49A6A; --hero-bg:#08111D; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.7 var(--serif);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--hero-copper);outline-offset:3px;border-radius:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:8px 12px;z-index:10}
+.skip:focus{left:8px}
+
+/* Hero */
+.hero{background:var(--hero-bg);color:var(--hero-ink);padding-bottom:72px}
+.nav{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between;padding:22px 0 44px;font:600 .92rem var(--sans)}
+.nav .brand{font-weight:700;font-size:1rem;text-decoration:none}
+.nav ul{display:flex;flex-wrap:wrap;gap:6px 24px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;color:var(--hero-muted)}
+.nav ul a:hover{color:var(--hero-ink)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center}
+.role{font:600 .95rem var(--sans);color:var(--hero-copper);margin:0 0 14px}
+h1{font:600 clamp(2rem,4.6vw,3.15rem)/1.12 var(--serif);letter-spacing:-.012em;margin:0 0 20px}
+.lede{color:var(--hero-muted);font-size:1.12rem;max-width:34em;margin:0 0 28px}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:0}
+.btn{font:600 .92rem var(--sans);padding:.72rem 1.15rem;border-radius:6px;text-decoration:none;border:1px solid rgba(255,255,255,.32);color:var(--hero-ink)}
+.btn.primary{background:var(--hero-copper);border-color:var(--hero-copper);color:#0F2036}
+.btn:hover{filter:brightness(1.08)}
+
+/* Threshold demo */
+.demo{margin:0;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);border-radius:10px;padding:20px}
+.demo figcaption{font-size:.98rem;color:var(--hero-muted);margin-bottom:12px}
+.demo figcaption strong{color:var(--hero-ink);font-family:var(--sans)}
+.demo svg{display:block;width:100%;height:auto}
+.demo .zone{fill:rgba(212,154,106,.12)}
+.demo .axis{stroke:rgba(255,255,255,.3);stroke-width:1}
+.demo .thr{stroke:var(--hero-copper);stroke-width:2.5}
+.demo .dot{fill:none;stroke:rgba(238,242,247,.75);stroke-width:1.4;transition:opacity .15s}
+.demo .dot.sus{fill:var(--hero-copper);stroke:var(--hero-copper)}
+.demo .dot.dim{opacity:.22}
+.demo text{font:600 11px var(--sans);fill:rgba(238,242,247,.72)}
+.demo label{display:block;font:600 .85rem var(--sans);margin:10px 0 6px}
+.demo input[type=range]{width:100%;accent-color:var(--hero-copper);height:28px}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px 20px;margin:14px 0 0}
+.stats div{border-top:1px solid rgba(255,255,255,.16);padding-top:8px}
+.stats dt{font:500 .8rem/1.35 var(--sans);color:var(--hero-muted)}
+.stats dd{margin:2px 0 0;font:600 1.7rem/1.1 var(--serif)}
+.legend,.note{font:500 .8rem/1.4 var(--sans);color:var(--hero-muted);margin:12px 0 0}
+
+/* Sections */
+section.block{padding:64px 0;border-top:1px solid var(--line)}
+main > section.block:first-child{border-top:0}
+.cols{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px 48px}
+h2{font:600 1.55rem/1.25 var(--serif);margin:0}
+.cols > div > :first-child{margin-top:0}
+p{margin:0 0 1em;max-width:42em}
+.rows{margin:0}
+.rows div{display:grid;grid-template-columns:190px minmax(0,1fr);gap:4px 24px;padding:14px 0;border-top:1px solid var(--line)}
+.rows div:last-child{border-bottom:1px solid var(--line)}
+.rows dt{font:700 .9rem/1.5 var(--sans)}
+.rows dd{margin:0}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{position:relative;padding:0 0 38px 26px;border-left:2px solid var(--line);margin-left:6px}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--copper)}
+.timeline h3{font:600 1.15rem/1.35 var(--serif);margin:0}
+.timeline .when{font:500 .85rem var(--sans);color:var(--muted);margin:2px 0 10px}
+.timeline ul{margin:0;padding-left:1.1em}
+.timeline li li{padding:0 0 .35em;border:0;margin:0}
+.timeline li li::before{display:none}
+
+/* Projects */
+.proj{border-left:3px solid var(--copper);padding-left:18px;margin:0 0 30px}
+.proj:last-child{margin-bottom:0}
+.proj h3{font:600 1.15rem var(--serif);margin:0 0 4px}
+.proj p{margin:0 0 .5em}
+.proj a{font:600 .9rem var(--sans);color:var(--copper)}
+
+.creds{list-style:none;margin:0;padding:0}
+.creds li{padding:12px 0;border-top:1px solid var(--line)}
+.creds li:last-child{border-bottom:1px solid var(--line)}
+.creds span{display:block;font:500 .88rem var(--sans);color:var(--muted)}
+.contact a{color:var(--copper);font-weight:600}
+.contact p{margin-bottom:.4em}
+footer{border-top:1px solid var(--line);padding:28px 0 48px;font:500 .85rem var(--sans);color:var(--muted)}
+
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;gap:36px}
+  .cols{grid-template-columns:1fr;gap:16px}
+  .rows div{grid-template-columns:1fr}
+  section.block{padding:48px 0}
+}
+</style>
 </head>
 <body>
-    <h1>Muhammad Jamshaid Sultan Durrani</h1>
-    <h2>Financial Crime Compliance | RegTech | Data Analytics</h2>
-    <p>Welcome to my portfolio. I am a compliance professional bridging AML/CFT frameworks with advanced data analytics (SQL, Python, Power BI).</p>
-    <div class="links">
-        <a href="https://www.linkedin.com/in/muhammad-jamshaid-sultan">LinkedIn</a>
-        <a href="https://github.com/jamshaid2sultan">GitHub</a>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hero">
+  <div class="wrap">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="#top">Jamshaid Sultan</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#expertise">Expertise</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#writing">Writing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero-grid" id="top">
+      <div>
+        <p class="role">Compliance Officer, Gulf International Bank</p>
+        <h1>Financial crime controls that can show their evidence.</h1>
+        <p class="lede">I am Muhammad Jamshaid Sultan Durrani: CAMS certified, CBUAE approved, working across AML, CFT, CPF and sanctions compliance, and testing every control with data in SQL, Python and Power BI.</p>
+        <p class="actions">
+          <a class="btn primary" href="mailto:jamshaid2sultan@gmail.com">Email me</a>
+          <a class="btn" href="https://www.linkedin.com/in/muhammad-jamshaid-sultan" rel="noopener">LinkedIn profile</a>
+          <!-- TODO: upload your final CV to this repo with exactly this file name, or change the link -->
+          <a class="btn" href="Jamshaid_Durrani_CV.pdf">Download CV</a>
+        </p>
+      </div>
+
+      <figure class="demo">
+        <figcaption><strong>Move the threshold.</strong> A synthetic transaction monitoring rule. Drag the line to see what the rule catches and what slips below it.</figcaption>
+        <svg id="plot" viewBox="0 0 560 230" role="img" aria-label="150 synthetic transactions plotted by value, with a movable alert threshold"></svg>
+        <label for="thr">Alert threshold</label>
+        <input type="range" id="thr" min="10" max="90" value="55">
+        <dl class="stats" aria-live="polite">
+          <div><dt>Alerts raised</dt><dd id="o-alerts">0</dd></div>
+          <div><dt>Suspicious cases caught</dt><dd id="o-caught">0</dd></div>
+          <div><dt>Suspicious cases below the line</dt><dd id="o-missed">0</dd></div>
+          <div><dt>Alerts that were suspicious</dt><dd id="o-prec">0%</dd></div>
+        </dl>
+        <p class="legend">Filled dots are suspicious, hollow dots are normal. The rule cannot see the difference, which is why below-the-line testing matters.</p>
+        <p class="note">Synthetic data. Illustrative only.</p>
+      </figure>
     </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="block" id="about">
+    <div class="wrap cols">
+      <h2>About</h2>
+      <div>
+        <p>I am a financial crime and regulatory compliance professional with 7+ years of experience across UAE financial institutions. My work covers AML, CFT, CPF and sanctions compliance, regulatory remediation, financial crime risk assessment and transaction monitoring optimisation.</p>
+        <p>What sets my work apart is the data side. I build the models, quality assurance frameworks and tools that show whether a control actually works, using SQL, Python, Power BI and advanced Excel.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="expertise">
+    <div class="wrap cols">
+      <h2>Expertise</h2>
+      <dl class="rows">
+        <div><dt>Financial crime compliance</dt><dd>AML, CFT, CPF, sanctions compliance, KYC, CDD and EDD, customer onboarding, transaction monitoring, sanctions screening, PEP and adverse media screening, STR/SAR, regulatory reporting.</dd></div>
+        <div><dt>Regulatory and risk</dt><dd>Regulatory compliance, remediation, Financial Crime Risk Assessment (FCRA), Risk and Control Self-Assessment (RCSA), Compliance Risk Self-Assessment (CRSA), risk modeling, quality assurance.</dd></div>
+        <div><dt>Data and analytics</dt><dd>Financial crime analytics, transaction monitoring threshold calibration, ETL and data modeling, SQL, Python, Power BI, advanced Excel (Power Query, dynamic array functions).</dd></div>
+        <div><dt>Systems</dt><dd>goAML, IEMS, Oracle FCCM, Napier Customer Sanction Screening, Safe-Watch (SSW), World-Check, Universal Banking System (UBS), Regulatory Compliance Management (RCM).</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="block" id="experience">
+    <div class="wrap cols">
+      <h2>Experience</h2>
+      <ol class="timeline">
+        <li>
+          <h3>Compliance Officer, Gulf International Bank</h3>
+          <p class="when"><time>February 2026</time> to present</p>
+          <ul>
+            <li>Directed New-to-Bank corporate onboarding and periodic KYC reviews, covering legal entity verification, UBO mapping and risk-based CDD and EDD, including source of wealth and source of funds validation.</li>
+            <li>Coordinated the bank's remediation programme across governance, risk, KYC, screening and monitoring, supporting timely closure of regulatory findings.</li>
+            <li>Executed the Financial Crime Risk Assessment, Risk and Control Self-Assessment and Compliance Risk Self-Assessment.</li>
+            <li>Tuned transaction monitoring thresholds with above-the-line and below-the-line analysis, using Python on alert volumes, conversion rates and false positives.</li>
+            <li>Prepared regulatory submissions including compliance RFIs, AML/CFT data collection and FATCA/CRS.</li>
+          </ul>
+        </li>
+        <li>
+          <h3>Compliance Officer, Index Exchange</h3>
+          <p class="when"><time>January 2023</time> to April 2024, and <time>October 2024</time> to December 2025</p>
+          <ul>
+            <li>Led remediation of CBUAE financial crime observations through to independent validation and formal closure.</li>
+            <li>Developed the Financial Crime Risk Assessment methodology and the customer risk assessment model.</li>
+            <li>Ran a transaction monitoring threshold optimisation project: a spreadsheet model that replicated the rule logic, above-the-line and below-the-line analysis, and third-party validation.</li>
+            <li>Designed a statistical quality assurance framework and built a compliance analytics environment in SQL and Power BI.</li>
+            <li>Built Power Query tools that automated transaction monitoring alert narratives and standardised enhanced due diligence.</li>
+          </ul>
+        </li>
+        <li>
+          <h3>Alternate Compliance Officer (CBUAE approved), Dar Exchange</h3>
+          <p class="when"><time>September 2022</time> to December 2022</p>
+          <ul>
+            <li>Developed the corporate KYC onboarding framework and an enhanced due diligence framework for correspondent relationships.</li>
+            <li>Acted as primary liaison for AML/CFT matters with the CBUAE and the FIU, and performed checker-level reviews of alerts, investigations and STR/SAR submissions.</li>
+          </ul>
+        </li>
+        <li>
+          <h3>AML Risk Officer, Al Razouki Exchange</h3>
+          <p class="when"><time>March 2019</time> to August 2022</p>
+          <ul>
+            <li>Ran end-to-end compliance operations as a maker: onboarding, KYC renewals, screening, transaction monitoring, alert disposition, STR/SAR drafting and goAML reporting.</li>
+            <li>Contributed to the financial crime risk assessment and the risk appetite framework.</li>
+          </ul>
+        </li>
+        <li>
+          <h3>Business Analyst, DynamicBits</h3>
+          <p class="when"><time>September 2015</time> to December 2018</p>
+          <ul>
+            <li>Business analyst on Trade 360, a point-of-sale and accounting system: turned business requirements into functional specifications and wrote the SQL for the data logic.</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" id="projects">
+    <div class="wrap cols">
+      <h2>Projects</h2>
+      <div>
+        <article class="proj">
+          <h3>LambdaMagic: Excel LAMBDA library</h3>
+          <p>A library of reusable Excel LAMBDA functions for compliance data, such as working out the next KYC review year. Examples use synthetic data only.</p>
+          <!-- TODO: replace with the exact URL of your gist or repo -->
+          <a href="https://github.com/jamshaid2sultan" rel="noopener">View on GitHub</a>
+        </article>
+        <article class="proj">
+          <h3>Cluster Detection Tool</h3>
+          <p>A network analytics tool that finds suspicious transaction patterns, including one-to-many, many-to-one and many-to-many relationships, with node-link analysis to support typology-based investigations.</p>
+        </article>
+        <article class="proj">
+          <h3>ProFiler</h3>
+          <p>A compliance-focused document management system that centralises customer and transaction documents, with role-based access control, optional encryption and audit trails for regulatory record-keeping.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="writing">
+    <div class="wrap cols">
+      <h2>Writing</h2>
+      <div>
+        <p>I post two ongoing series on LinkedIn. LambdaMagic shares one Excel LAMBDA function at a time. Compliance Concepts explains financial crime ideas through evidence and testing. All examples use synthetic or public data.</p>
+        <p><a href="https://www.linkedin.com/in/muhammad-jamshaid-sultan/recent-activity/all/" rel="noopener" style="font:600 .92rem var(--sans);color:var(--copper)">Read the posts on LinkedIn</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="credentials">
+    <div class="wrap cols">
+      <h2>Credentials</h2>
+      <ul class="creds">
+        <li>Certified Anti-Money Laundering Specialist (CAMS)<span>ACAMS, 2021</span></li>
+        <li>Google Data Analytics Certificate<span>Google Career Certificate, April 2023</span></li>
+        <li>Bachelor of Business Administration, Finance<span>Islamia University of Bahawalpur, 2015</span></li>
+        <!-- TODO: delete the next line if you prefer not to show work in progress -->
+        <li>Working toward: CISI UAE Financial Rules and Regulations, and Chainalysis certification</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="block contact" id="contact">
+    <div class="wrap cols">
+      <h2>Contact</h2>
+      <div>
+        <p>I am open to financial crime and regulatory compliance roles in the UAE, especially in payments, fintech, DIFC and ADGM firms.</p>
+        <p>Email: <a href="mailto:jamshaid2sultan@gmail.com">jamshaid2sultan@gmail.com</a></p>
+        <!-- TODO: remove this line if you prefer not to show your phone number publicly -->
+        <p>Phone: <a href="tel:+971523456507">+971 52 345 6507</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/muhammad-jamshaid-sultan" rel="noopener">linkedin.com/in/muhammad-jamshaid-sultan</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">Muhammad Jamshaid Sultan Durrani, UAE. Examples on this site use synthetic data. No confidential information from any employer is shown.</div>
+</footer>
+
+<script>
+(function () {
+  var svgNS = "http://www.w3.org/2000/svg";
+  var svg = document.getElementById("plot");
+  var range = document.getElementById("thr");
+  var W = 560, H = 230, L = 14, R = 14, T = 26, B = 36;
+
+  function rng(a) {
+    return function () {
+      a |= 0; a = (a + 0x6D2B79F5) | 0;
+      var t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  function el(name, attrs) {
+    var e = document.createElementNS(svgNS, name);
+    for (var k in attrs) e.setAttribute(k, attrs[k]);
+    return e;
+  }
+  function X(v) { return L + (v / 100) * (W - L - R); }
+  function Y(t) { return T + t * (H - T - B); }
+
+  var rand = rng(20261213);
+  var pts = [], totalSus = 0, i;
+  for (i = 0; i < 150; i++) {
+    var v = Math.pow(rand(), 1.5) * 100;
+    var p = 0.015 + 0.55 * Math.pow(v / 100, 3);
+    var s = rand() < p;
+    var y = rand();
+    if (s) totalSus++;
+    pts.push({ v: v, y: y, s: s });
+  }
+
+  var zone = el("rect", { y: T - 10, height: H - T - B + 20, "class": "zone" });
+  svg.appendChild(zone);
+  svg.appendChild(el("line", { x1: L, x2: W - R, y1: H - B + 14, y2: H - B + 14, "class": "axis" }));
+
+  var tl = el("text", { x: L, y: 14 }); tl.textContent = "Below the line";
+  var tr = el("text", { x: W - R, y: 14, "text-anchor": "end" }); tr.textContent = "Above the line: alerts raised";
+  var lo = el("text", { x: L, y: H - 6 }); lo.textContent = "Lower value";
+  var hi = el("text", { x: W - R, y: H - 6, "text-anchor": "end" }); hi.textContent = "Higher value";
+  svg.appendChild(tl); svg.appendChild(tr); svg.appendChild(lo); svg.appendChild(hi);
+
+  var dots = pts.map(function (pt) {
+    var c = el("circle", { cx: X(pt.v).toFixed(1), cy: Y(pt.y).toFixed(1), r: 4.2, "class": pt.s ? "dot sus" : "dot" });
+    svg.appendChild(c);
+    return c;
+  });
+
+  var line = el("line", { y1: T - 10, y2: H - B + 14, "class": "thr" });
+  svg.appendChild(line);
+
+  var oAlerts = document.getElementById("o-alerts");
+  var oCaught = document.getElementById("o-caught");
+  var oMissed = document.getElementById("o-missed");
+  var oPrec = document.getElementById("o-prec");
+
+  function update() {
+    var t = +range.value, x = X(t), alerts = 0, caught = 0, j;
+    line.setAttribute("x1", x); line.setAttribute("x2", x);
+    zone.setAttribute("x", x); zone.setAttribute("width", W - R - x);
+    for (j = 0; j < pts.length; j++) {
+      var above = pts[j].v >= t;
+      dots[j].classList.toggle("dim", !above);
+      if (above) { alerts++; if (pts[j].s) caught++; }
+    }
+    oAlerts.textContent = alerts;
+    oCaught.textContent = caught + " of " + totalSus;
+    oMissed.textContent = totalSus - caught;
+    oPrec.textContent = (alerts ? Math.round((caught / alerts) * 100) : 0) + "%";
+  }
+  range.addEventListener("input", update);
+  update();
+})();
+</script>
 </body>
 </html>
